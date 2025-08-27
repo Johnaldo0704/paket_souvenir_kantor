@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Galeri Paket Souvenir - Paket Souvenir Kantor</title>
+    <meta
+      name="description"
+      content="Detail galeri paket souvenir kantor berkualitas dan unik."
+    />
+    <meta
+      name="keywords"
+      content="galeri souvenir kantor, paket souvenir, souvenir custom, souvenir premium"
+    />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+
+    <style>
+      /* ---------- GALERI PORTFOLIO ---------- */
+      .portfolio-details-section {
+        padding: 80px 0;
+      }
+      .portfolio-main-image {
+        margin-bottom: 30px;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .portfolio-main-image img {
+        width: 100%;
+        display: block;
+        border-radius: 10px;
+      }
+      .portfolio-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+      .portfolio-gallery a {
+        flex: 1 1 calc(33% - 20px);
+        max-width: calc(33% - 20px);
+        border-radius: 10px;
+        overflow: hidden;
+        display: block;
+      }
+      .portfolio-gallery a img {
+        width: 100%;
+        display: block;
+        border-radius: 10px;
+        transition: transform 0.3s;
+      }
+      .portfolio-gallery a:hover img {
+        transform: scale(1.05);
+      }
+      @media (max-width: 992px) {
+        .portfolio-gallery a {
+          flex: 1 1 calc(45% - 20px);
+          max-width: calc(45% - 20px);
+        }
+      }
+      @media (max-width: 576px) {
+        .portfolio-gallery a {
+          flex: 1 1 100%;
+          max-width: 100%;
+        }
+      }
+
+      .sidebar .portfolio-info ul {
+        list-style: none;
+        padding: 0;
+      }
+      .sidebar .portfolio-info ul li {
+        margin-bottom: 10px;
+        font-weight: 500;
+      }
+      .sidebar .portfolio-info ul li span {
+        font-weight: 700;
+      }
+      .sidebar .portfolio-info .buttons a {
+        margin-right: 10px;
+        margin-top: 10px;
+        display: inline-block;
+      }
+
+      .testimonial-content {
+        background: #f7f7f7;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+      }
+      .testimonial-content p {
+        margin: 0;
+        font-style: italic;
+      }
+
+      .additional-context {
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div
+        class="container-fluid container-xl position-relative d-flex align-items-center"
+      >
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <h1 class="sitename">PaketSouvenirKantor</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+            <li><a href="Layanan.html">Layanan</a></li>
+            <li><a href="Portofolio.html" class="active">Portofolio</a></li>
+            <li><a href="team.html">Tim</a></li>
+            <li class="dropdown">
+              <a href="#"><span>Blog/Artikel</span> 
+        <i class="bi bi-chevron-down toggle-dropdown"></i>
+      </a>
+      <ul>
+        <li><a href="AP1.html">Artikel Pilar 1</a></li>
+        <li><a href="APP1.html">Artikel Pendukung Pilar 1.1</a></li>
+        <li><a href="APP2.html">Artikel Pendukung Pilar 1.2</a></li>
+        <li><a href="APP3.html">Artikel Pendukung Pilar 1.3</a></li>
+        <li><a href="APP4.html">Artikel Pendukung Pilar 1.4</a></li>
+        <li><a href="AP2.html">Artikel PILAR 2</a></li>  
+        <li><a href="APP2-0.html">Artikel Pendukung Pilar 2</a></li>
+        <li><a href="APP2-1.html">Artikel Pendukung Pilar 2.1</a></li>
+        <li><a href="APP2-2.html">Artikel Pendukung Pilar 2.2</a></li>
+        <li><a href="APP2-3.html">Artikel Pendukung Pilar 2.3</a></li>
+        <li><a href="APP2-4.html">Artikel Pendukung Pilar 2.4</a></li>               
+      </ul>
+            </li>
+            <li><a href="Kontak.html">Kontak</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Page Title -->
+      <div
+        class="page-title dark-background"
+        data-aos="fade"
+        style="background-image: url(assets/img/construction/showcase-2.webp)"
+      >
+        <div class="container position-relative">
+          <h1><h3>Detail Galeri Paket Souvenir</h3></h1>
+          <nav class="breadcrumbs">
+            <ol>
+              <li><a href="index.html">Beranda</a></li>
+              <li class="current">Detail Galeri</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <!-- End Page Title -->
+
+      <main class="main" style="margin-top: 100px">
+        <!-- Portfolio Details Section -->
+        <section class="portfolio-details-section">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-8">
+                <!-- Main Image -->
+                <div class="portfolio-main-image">
+                  <img
+                    src="assets/img/Background/Picture2.png"
+                    alt="Paket Souvenir Premium"
+                  />
+                </div>
+
+                <!-- Gallery -->
+                <div class="portfolio-gallery">
+                  <a href="Paket Suvenir Custom.html" target="_blank">
+                    <img
+                      src="assets/img/Background/Picture7.png"
+                      alt="Paket Souvenir Costom"
+                    />
+                  </a>
+                  <a href="Paket Suvenir Premium.html" target="_blank">
+                    <img
+                      src="assets/img/Background/Picture10.png"
+                      alt="Paket Souvenir Premium"
+                    />
+                  </a>
+                  <a href="Even & Getring.html" target="_blank">
+                    <img
+                      src="assets/img/Background/Picture15.png"
+                      alt="Event & Getring"
+                    />
+                  </a>
+                  <a href="Desain Branding.html" target="_blank">
+                    <img
+                      src="assets/img/Background/Picture33.png"
+                      alt="Paket Souvenir Desain Branding"
+                    />
+                  </a>
+                  <a href="Konsultasi Gratis.html" target="_blank">
+                    <img
+                      src="assets/img/Background/Picture22.png"
+                      alt="Konsultasi Gratis"
+                    />
+                  </a>
+                </div>
+
+                <!-- Description -->
+                <div class="portfolio-description mt-4">
+                  <h2>Dokumentasi Paket Souvenir Kantor</h2>
+                  <p>
+                    Berbagai paket souvenir kantor kami yang dikirim dengan
+                    kualitas premium, custom sesuai kebutuhan perusahaan, dan
+                    event khusus. Setiap paket dirancang untuk memberikan kesan
+                    profesional, elegan, dan unik.
+                  </p>
+                  <p>
+                    Galeri ini menampilkan rangkaian paket yang sudah dikirim ke
+                    klien, menunjukkan kreativitas, kemasan menarik, serta
+                    variasi produk yang kami tawarkan.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="sidebar">
+                  <div class="portfolio-info">
+                    <h3>Informasi Paket</h3>
+                    <ul>
+                      <li><span>Kategori:</span> Premium • Custom • Event</li>
+                      <li><span>Lokasi:</span> Kota Anda</li>
+                      <li><span>Kontak:</span> 0822-1122-1909</li>
+                      <li class="buttons">
+                        <a href="Layanan.html" class="btn btn-primary btn-sm">Lihat Layanan</a>
+                    </ul>
+
+                    <!-- Tambahkan CSS ini di <style> atau file CSS Anda -->
+                    <style>
+                    /* Tombol "Lihat Layanan" */
+                    li.buttons .btn-primary {
+                      background-color: #d46a00; /* Warna orens tua */
+                      border-color: #d46a00;
+                      color: #fff;
+                      transition: all 0.3s;
+                    }
+
+                    li.buttons .btn-primary:hover {
+                      background-color: #fff;
+                      color: #d46a00;
+                      border-color: #d46a00;
+                    }
+
+                    /* Tombol "Pesan Sekarang" */
+                    li.buttons .btn-outline {
+                      color: #d46a00;
+                      border-color: #d46a00;
+                      transition: all 0.3s;
+                    }
+
+                    li.buttons .btn-outline:hover {
+                      background-color: #d46a00;
+                      color: #fff;
+                    }
+                    </style>
+
+                  <div class="client-testimonial mt-4">
+                    <div class="testimonial-content">
+                      <p>
+                        Produk berkualitas, dikemas dengan rapi, dan pelayanan
+                        cepat. Tim kami puas dengan hasilnya!
+                      </p>
+                    </div>
+                    <div class="client-info d-flex align-items-center mt-2">
+                      <img
+                        src="assets/img/person/person-f-5.webp"
+                        class="testimonial-img rounded-circle me-2"
+                        alt="Klien Paket Souvenir Kantor"
+                        width="50"
+                      />
+                      <div>
+                        <h5>Klien Perusahaan</h5>
+                        <span>Paket Souvenir Kantor</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-challenges mt-4">
+                    <h3>Fokus Paket</h3>
+                    <ul>
+                      <li>
+                        <i class="bi bi-check-circle"></i> Kualitas premium &
+                        custom
+                      </li>
+                      <li>
+                        <i class="bi bi-check-circle"></i> Kemasan elegan &
+                        menarik
+                      </li>
+                      <li>
+                        <i class="bi bi-check-circle"></i> Tepat waktu
+                        pengiriman
+                      </li>
+                      <li>
+                        <i class="bi bi-check-circle"></i> Cocok untuk event &
+                        corporate gift
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      
+      <!-- /Project Details Section -->
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-4">
+            <div class="footer-brand">
+              <a href="index.html" class="logo d-flex align-items-center mb-3">
+                <span class="sitename">SouvenirKantor</span>
+              </a>
+              <p class="tagline">
+                Paket souvenir kantor praktis dan elegan untuk klien, karyawan, atau event perusahaan, dengan pilihan produk berkualitas dan desain personal sesuai identitas perusahaan.
+              </p>
+
+              <div class="social-links mt-4">
+                <a href="#" aria-label="Facebook"
+                  ><i class="bi bi-facebook"></i
+                ></a>
+                <a href="#" aria-label="Instagram"
+                  ><i class="bi bi-instagram"></i
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="bi bi-linkedin"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="bi bi-twitter-x"></i
+                ></a>
+                <a href="#" aria-label="Dribbble"
+                  ><i class="bi bi-dribbble"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="footer-links-grid">
+              <div class="row">
+                <div class="col-6 col-md-4">
+                  <h5>Perusahaan</h5>
+                  <ul class="list-unstyled">
+                    <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+                    <li><a href="team.html">Tim Kami</a></li>
+                  </ul>
+                </div>
+                <div class="col-6 col-md-4">
+                  <h5>Layanan</h5>
+                  <ul class="list-unstyled">
+                    <li>
+                      <a href="Paket Suvenir Custom.html"
+                        >Paket Suvenir Custom</a
+                      >
+                    </li>
+                    <li>
+                      <a href="Paket Suvenir Premium.html"
+                        >Paket Suvenir Premium</a
+                      >
+                    </li>
+                    <li>
+                      <a href="Even & Getring.html">Paket Event & Gathering</a>
+                    </li>
+                    <li><a href="Desain Branding.html">Desain Branding</a></li>
+                  </ul>
+                </div>
+                <div class="col-6 col-md-4">
+                  <h5>Dukungan</h5>
+                  <ul class="list-unstyled">
+                    <li>
+                      <a
+                        href="https://wa.me/6282211221909"
+                        class="btn btn-outline"
+                        >Pusat Bantuan</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://wa.me/6282211221909"
+                        class="btn btn-outline"
+                        >Hubungi Kami</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2">
+            <div class="footer-cta">
+              <h5>Pesan Sekarang</h5>
+              <a href="https://wa.me/6282211221909" class="btn btn-outline"
+                >Hubungi Kami</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="footer-bottom-content">
+                <p class="mb-0">
+                  © <span class="sitename">Paket Souvenir Kantor</span>. Semua
+                  Hak Dilindungi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
